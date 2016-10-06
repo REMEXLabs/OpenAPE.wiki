@@ -3,7 +3,7 @@ Welcome to the OpenAPE wiki! On this page students can find all Information to p
 ##Further Information
 [Vision:](Vision)
 [Working Guidelines](WorkingGuidelines)
-[Workpackages](Workpackages)
+[Work packages](WorkPackages)
 [Contact and responsibilities](contact)
 
 
