@@ -2,8 +2,8 @@ Welcome to the OpenAPE wiki! On this page students can find all Information to p
 
 ##Further Information
 [Vision:](Vision)
-[Management handbook]
-{Workpackages}
-{Responsibilities}
+[Working Guidelines](WorkingGuidelines
+[Workpackages]Workpackages)
+[Contact and responsibilities](contact)
 
 
