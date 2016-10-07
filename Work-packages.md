@@ -13,10 +13,16 @@ This work package comprises the implementation of an context Management infrastr
 * matchmaking Service Interface
 
 ### Client libraries
-For all Services mentioned above
+Client libraries for all Services mentioned above
+
+### User Interface Resource Management Tool
+A tool to manage user Interface resources on the resource Server. 
 
 ## Work package 2: Matchmaker
 
-## Work package 3: User Interface implementation and Show cases
-* Online anking bapplication
+## Work package 3: Snappshotter
+A tool that enables the snapshotting of current context conditions.
+
+## Work package 4: User Interface implementation and Show cases
+* Online banking bapplication
 * Smart home szenario
