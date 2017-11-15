@@ -15,7 +15,8 @@ The OpenAPE Project Supports an fully automated deployment process. In order to 
 * create a Maven master Password. Therefore you Need to:
   * Create a file ```Settings-Security.xml``` in  ```<user_home>/.m2``` folder 
   * add the following Content:
-```<settingsSecurity>
+```
+<settingsSecurity>
     <master></master>
 </settingsSecurity>```
   * open a command line,
