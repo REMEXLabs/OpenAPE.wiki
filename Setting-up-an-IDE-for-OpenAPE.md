@@ -25,7 +25,6 @@ The OpenAPE Project Supports an fully automated deployment process. In order to 
 * Provide the Server Location data:
   * Create a ```Settings.xml``` file in your ```<user_home>/.m2``` Folder,
    * add the following content
-  ``
 `<settings>`
     `<profiles>`
         `<profile>`
@@ -43,7 +42,6 @@ The OpenAPE Project Supports an fully automated deployment process. In order to 
         `<activeProfile>openape</activeProfile>`
     `</activeProfiles>`
 `</settings>`
-  ``
    * add the required Information from your Server to the ```<openape.host> and ```<openape.installdir>``` properties.
 * Provide the Server Access data:  
  * Go to your ```<maven_home>```/conf```Folder and open ```Settings.xml```.
