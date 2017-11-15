@@ -18,7 +18,8 @@ The OpenAPE Project Supports an fully automated deployment process. In order to 
 ```
 <settingsSecurity>
     <master></master>
-</settingsSecurity>```
+</settingsSecurity>
+```
   * open a command line,
   * type ```mvn --encrypt-master-password```,
   * Type in your Password.
