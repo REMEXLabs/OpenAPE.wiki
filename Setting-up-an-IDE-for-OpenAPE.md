@@ -23,7 +23,7 @@ The OpenAPE Project Supports an fully automated deployment process. In order to 
   * open a command line,
   * type ```mvn --encrypt-master-password```,
   * Type in your Password.
-  * copy the encrypted Password to your  ```Settings-security.xml```.xml``` and place it between the opening and closing ```master``` tags.
+  * copy the encrypted Password to your  ```Settings-security.xml```.xml``` and place it between the opening and closing master``` tags.
 * Provide the Server Location data:
   * Create a ```Settings.xml``` file in your ```<user_home>/.m2``` Folder,
    * add the following content
@@ -48,7 +48,7 @@ The OpenAPE Project Supports an fully automated deployment process. In order to 
 ```
    * add the required Information from your Server to the ```<openape.host> and ```<openape.installdir>``` properties.
 * Provide the Server Access data:  
- * Go to your ```<maven_home>```/conf```Folder and open ```Settings.xml```.
+ * Go to your ```<maven_home>```/conf```Folder and open Settings.xml```.
   * Add a new Server configuration by adding the following Code to the ```<servers>``` tag:
   ```
   <server>
@@ -61,6 +61,6 @@ The OpenAPE Project Supports an fully automated deployment process. In order to 
     *   go to the command line,
     * type ```mvn --encrypt-password```
     * type in your Password,
-    * copy it to the ```<password```> tag.
+    * copy it to the ```<password>``` tag.
 
 From now on you should be able to execute ```mvn install```.
