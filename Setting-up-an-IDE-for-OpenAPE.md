@@ -46,7 +46,7 @@ The OpenAPE Project Supports an fully automated deployment process. In order to 
     </activeProfiles>
 </settings>
 ```
-   * add the required Information from your Server to the ```<openape.host> and ```<openape.installdir>``` properties.
+   * add the required Information from your Server to the ```<openape.host>``` and ```<openape.installdir>``` properties.
 * Provide the Server Access data:  
  * Go to your ```<maven_home>```/conf```Folder and open Settings.xml```.
   * Add a new Server configuration by adding the following Code to the ```<servers>``` tag:
