@@ -9,8 +9,9 @@ On this page we describe everything you Need to now if you want to develope with
 ## Setting up the OpenAPE Project in your IDE
 * Checkout the OpenAPE repository to your local System.
 * Import it as a new Maven Project into your IDE.
-``
+
 ## Automated deployment mechanism   
+### Setup
 The OpenAPE Project Supports an fully automated deployment process. In order to make use of it you Need to complete the following steps:
 * create a Maven master Password. Therefore you Need to:
   * Create a file ```Settings-Security.xml``` in  ```<user_home>/.m2``` folder 
@@ -63,4 +64,20 @@ The OpenAPE Project Supports an fully automated deployment process. In order to 
     * type in your Password,
     * copy it to the ```<password>``` tag.
 
-From now on you should be able to execute ```mvn install```.
+It might be helpful to setup two different profiles in order to enable the deployment to a production and a testing environment.
+
+### Building OpenAPE
+Open the command line and move to the folder with your OpenAPE maven project.
+if you execute ``mvn package``  the project is build as in the regular maven life cycle.
+If you execute ``mvn install``  the regular maven install is executed. Additionally the builded war file is deployed to the locations specified in your settings.xml. This might take a minute or so.
+
+### Typical errors
+This are the most likely occuring errors:
+*  The script does not finish:
+  It is likely that you do not have the apropriate accessrights for the folder to which you want to deploy your war file.
+* The script is breaking:
+  Again, check the accessrights of your deployment folder. Also, check the linefeeds of the prepare.sh and install.sh files in folder server/src/installation. They must be set to``lf`` and not to ``crlf``.
+* Script breaks because of failing Unit tests:
+  Sometimes it is not possible to fix the Unit tests immediately. You can skip all test with the ``-DskipTests`` option. In order to do so type ``mvn package -DskipTests``  on the command line (same for install).
+* Script is breaking after a long time:
+  Make sure that your mongodb is running/is correctly setup. 
