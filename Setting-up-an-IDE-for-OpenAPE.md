@@ -5,10 +5,20 @@ On this page we describe everything you Need to now if you want to develope with
 * Maven 3.x,
 * Git,
 * an IDE, e.g., the Eclipse IDE for Standard Java Developers.
+* MongoDb 3.4.x
 
 ## Setting up the OpenAPE Project in your IDE
 * Checkout the OpenAPE repository to your local System.
 * Import it as a new Maven Project into your IDE.
+
+## Installing MongoDB
+A MongoDB must be setup in order to run OpenAPE from your IDE. For further instructions go to ``Setup database and server/setup MongoDB`` read the readme.txt and execute the setup.js.
+
+
+## Running OpenAPE from your IDE
+In Eclipse you can start OpenAPE like a regular Java project by pressing f11. If you receive a message that the main method is not specified look for the ``Main``  Class. There you will find the main method.
+Navigate your browser to ``localhost:4567``  to see the OpenAPE landing page.
+ 
 
 ## Automated deployment mechanism   
 ### Setup
