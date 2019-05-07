@@ -4,16 +4,16 @@
 * Inter component communication
 * ISO/IEC 24752-8 
 
-Contakt:
+Contact:
 * smirek@hdm-stuttgart.de
 
 
 ## Andreas Stiegler
 * Technical lead
-* machin learning / matchmaking
+* machine learning / matchmaking
 * ISO/IEC 24751
 
-Contakt:
+Contact:
 stiegler@hdm-stuttgart.de
 
 ## Gottfried Zimmermann
