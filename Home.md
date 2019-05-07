@@ -2,9 +2,9 @@ Welcome to the OpenAPE wiki! On this page students can find all Information to p
 
 ## Further Information
 
-* [Vision:](Vision)
-* [Working Guidelines](WorkingGuidelines)
-* [Work packages](WorkPackages)
-* [Contact and responsibilities](contact)
+* [Vision](https://github.com/REMEXLabs/OpenAPE/wiki/Vision)
+* [Working Guidelines](https://github.com/REMEXLabs/OpenAPE/wiki/Working-Guidelines)
+* [Work packages](https://github.com/REMEXLabs/OpenAPE/wiki/Work-packages)
+* [Contact and responsibilities](https://github.com/REMEXLabs/OpenAPE/wiki/contact)
 
 
